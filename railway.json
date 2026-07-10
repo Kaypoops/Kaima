@@ -1,13 +1,7 @@
 {
   "build": {
     "builder": "NIXPACKS",
-    "buildCommand": "npm install",
-    "nixpacksPlan": {
-      "providers": ["node"],
-      "variables": {
-        "NODE_VERSION": "22"
-      }
-    }
+    "buildCommand": "npm install"
   },
   "deploy": {
     "startCommand": "node dashboard.js & node agent.js",
